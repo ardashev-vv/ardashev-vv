@@ -1,5 +1,7 @@
-![Vladislav Ardashev — CRM, mobile apps & automation](./header.svg)
+[![ardashev. — I love it when it all comes together.](./ardashev.png)](https://ardashev.tech/)
 
-I build CRM systems and mobile apps. I work on the connections between them, so a team can update a record once and see the change on both desktop and mobile.
+I’m Vladislav Ardashev. I build CRM systems and mobile apps, and automate the work that connects them.
 
-[View my pull requests](https://github.com/search?q=author%3Aardashev-vv+is%3Apublic+is%3Apr&type=pullrequests) · [Ask a question](https://github.com/ardashev-vv/ardashev-vv/issues/new)
+I built [Desk](https://ardashev.tech/projects/desk) to keep client requests, conversations and cost approvals together. I use [Life](https://ardashev.tech/projects/life) to plan client work alongside personal commitments.
+
+[Portfolio](https://ardashev.tech/) · [Public pull requests](https://github.com/search?q=author%3Aardashev-vv+is%3Apublic+is%3Apr&type=pullrequests) · [Ask a question](https://github.com/ardashev-vv/ardashev-vv/issues/new)
